@@ -1,16 +1,13 @@
-# Hi, I’m Theo 👋
+# Hey, I’m Theo 👋
 
-I build web apps and data tools that make everyday work easier. I like turning messy spreadsheets into dashboards that answer a simple question: **What needs attention next?**
+I build little web apps that answer big questions like “What needs attention?” and “Wait, which tab has the latest numbers?”
 
-### What I build
-- **Disaster response tools** for tracking relief supplies, requests, and follow-ups.
-- **Workflow and reporting apps** that cut down on repeat data entry.
-- **Browser-based 3D experiments**, from scene editors to reusable assets.
+- 📦 **Disaster response:** tools for tracking relief supplies, requests, and follow-ups.
+- 📊 **Workflow and reporting:** fewer copy-pastes, fewer spreadsheets named `FINAL_final_v3`.
+- 🎮 **Browser 3D:** scene editors and reusable props, because not everything has to be a spreadsheet.
 
-### What I work with
-I use **JavaScript, Google Apps Script, and Google Sheets** to build lightweight apps and dashboards.
+**My usual tools:** JavaScript, Google Apps Script, and Google Sheets. Yes, Sheets counts.
 
-### How I use AI
-I use AI to prototype apps, review code, and draft reports. I test changes before they go live and check report figures against the original records.
+**AI helps. It doesn’t get the final say.** I use it to prototype apps, review code, and draft reports. I still test changes before they go live and check the numbers against the original records.
 
-I’m open to collaborating on civic tech, data visualization, and tools for small teams. Also happy to talk pizza. 🍕
+Happy to talk civic tech, dashboards, or pizza. Especially pizza. 🍕
